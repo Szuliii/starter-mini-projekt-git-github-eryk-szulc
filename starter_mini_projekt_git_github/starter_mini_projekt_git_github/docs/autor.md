@@ -1,8 +1,8 @@
 # Autor projektu
 
-Imię i nazwisko: ........................................
-Klasa / grupa: ..........................................
-Data wykonania: .........................................
+Imię i nazwisko: Eryk Szulc
+Klasa / grupa: 4TP
+Data wykonania: 24.05.2026
 
 ## Mój opis pracy
 
