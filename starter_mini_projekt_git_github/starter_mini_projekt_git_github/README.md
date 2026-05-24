@@ -9,7 +9,7 @@ Klasa / grupa: ..........................................
 
 ## Cel projektu
 
-Napisz własnymi słowami, po co powstał projekt i czego uczysz się podczas pracy z Git oraz GitHub.
+Celem projektu jest nauka podstaw Gita i GitHuba
 
 ## Opis projektu
 
