@@ -11,3 +11,5 @@ Przed użyciem SSH należy mieć dodany klucz publiczny do konta GitHub i sprawd
 ```bash
 ssh -T git@github.com
 ```
+
+W naszym projekcie użyliśmy bezpiecznego połączenia przez HTTPS.
